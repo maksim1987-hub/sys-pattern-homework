@@ -42,7 +42,8 @@
 ```
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота 1](ссылка на скриншот 1)`
+![1](<img width="1600" height="900" alt="4-4" src="https://github.com/user-attachments/assets/0d9b6059-36ed-4aec-83ce-856373754bd6" />
+)`
 
 
 ---
@@ -67,7 +68,8 @@
 ```
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота 2](ссылка на скриншот 2)`
+![2](<img width="1600" height="900" alt="2" src="https://github.com/user-attachments/assets/a7483637-83c7-4049-8ac2-dae7eb5236c6" />
+)`
 
 
 ---
@@ -92,7 +94,8 @@
 ```
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота](ссылка на скриншот)`
+![](<img width="1600" height="900" alt="3" src="https://github.com/user-attachments/assets/bd9f767c-2852-48b7-9448-196f70f3f287" />
+)`
 
 ### Задание 4
 
@@ -112,6 +115,14 @@
 ....
 ....
 ```
+<img width="1600" height="900" alt="4-4" src="https://github.com/user-attachments/assets/a318112b-e915-417a-bfb7-12eb8e03cd86" />
+<img width="1600" height="900" alt="4-1" src="https://github.com/user-attachments/assets/62797e5f-6e5b-4605-9b1d-d9b58e751a5a" />
+<img width="1600" height="900" alt="4-2" src="https://github.com/user-attachments/assets/a461e194-8190-45b7-b2c2-06c552bb35ea" />
+<img width="1600" height="900" alt="4-3" src="https://github.com/user-attachments/assets/73b6acfd-cb27-4cd4-a853-90d5bacab358" />
+<img width="1600" height="900" alt="4-4" src="https://github.com/user-attachments/assets/c66f35e6-c843-4ef0-99db-efc65b754ac2" />
 
-`При необходимости прикрепитe сюда скриншоты
-![Название скриншота](ссылка на скриншот)`
+
+
+
+
+![4-1 по 4-4 ](ссылка на скриншот)`
