@@ -1,4 +1,4 @@
-# Домашнее задание к занятию "`Название занятия`" - `Фамилия и имя студента`
+# Домашнее задание к занятию "`Практическое задание по занятию "Расширенные возможности SQL"" - `Черников Максим`
 
 
 ### Инструкция по выполнению домашнего задания
@@ -24,7 +24,14 @@
 
 ### Задание 1
 
-`Приведите ответ в свободной форме........`
+`SELECT CONCAT(s.first_name , " ", s.last_name) AS 'Сотрудник магазина', cm.city AS 'Город нахождения магазина', COUNT(c.customer_id) AS 'Количество покупателей'
+FROM staff AS s
+JOIN address AS a ON a.address_id = s.address_id
+JOIN city AS cm ON cm.city_id = a.city_id
+JOIN store AS st ON st.store_id = s.store_id
+JOIN customer AS c ON c.store_id = s.store_id
+GROUP BY staff_id
+HAVING COUNT(c.customer_id) > 300;`
 
 1. `Заполните здесь этапы выполнения, если требуется ....`
 2. `Заполните здесь этапы выполнения, если требуется ....`
@@ -42,14 +49,17 @@
 ```
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота 1](ссылка на скриншот 1)`
+![sql6](<img width="1600" height="900" alt="sql6" src="https://github.com/user-attachments/assets/4c2b9267-94d9-4c78-b0eb-ea16d5f6b1aa" />
+)`
 
 
 ---
 
 ### Задание 2
 
-`Приведите ответ в свободной форме........`
+`SELECT COUNT(length) AS 'Количество фильмов больше средней продолжительности'
+FROM film
+WHERE length > (SELECT AVG(length) FROM film);`
 
 1. `Заполните здесь этапы выполнения, если требуется ....`
 2. `Заполните здесь этапы выполнения, если требуется ....`
@@ -67,14 +77,19 @@
 ```
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота 2](ссылка на скриншот 2)`
+![sql7](<img width="1600" height="900" alt="sql7" src="https://github.com/user-attachments/assets/dc014a61-1502-408e-a1e4-aa704eeb46f1" />
+)`
 
 
 ---
 
 ### Задание 3
 
-`Приведите ответ в свободной форме........`
+`SELECT DATE_FORMAT(payment_date, '%Y.%m') AS 'Год и месяц c наибольшей суммой платежей', COUNT(rental_id) AS 'Количество аренд за месяц'
+FROM payment
+GROUP BY DATE_FORMAT(payment_date, '%Y.%m')
+ORDER BY SUM(amount) DESC
+LIMIT 1;`
 
 1. `Заполните здесь этапы выполнения, если требуется ....`
 2. `Заполните здесь этапы выполнения, если требуется ....`
@@ -92,7 +107,8 @@
 ```
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота](ссылка на скриншот)`
+![sql8](<img width="1600" height="900" alt="sql8" src="https://github.com/user-attachments/assets/814da6d0-4aad-4187-a34e-04c242a2f817" />
+)`
 
 ### Задание 4
 
