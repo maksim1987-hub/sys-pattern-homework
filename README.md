@@ -1,4 +1,4 @@
-# Домашнее задание к занятию "`Название занятия`" - `Фамилия и имя студента`
+# Домашнее задание к занятию "Практическое задание с самопроверкой «Работа с данными (DDL/DML)»" - `Черников Максим`
 
 
 ### Инструкция по выполнению домашнего задания
@@ -42,14 +42,79 @@
 ```
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота 1](ссылка на скриншот 1)`
+![1-1](<img width="1600" height="900" alt="1-1" src="https://github.com/user-attachments/assets/0a3b5239-ad94-4249-8022-ac09d55bfe46" />
+)`
+![1-2] (<img width="1600" height="900" alt="1-2" src="https://github.com/user-attachments/assets/6e9239eb-126e-403b-a346-cbabdf65f4a0" />
 
 
 ---
 
+1.2. Создайте учётную запись sys_temp.
+
+ ![1-3] (<img width="1600" height="900" alt="1-3" src="https://github.com/user-attachments/assets/aa506580-e42f-4f3e-a07d-c7c9f6ad6d2b" />
+
+1.3. Выполните запрос на получение списка пользователей в базе данных. (скриншот)
+
+ ![1-4] (<img width="1600" height="900" alt="1-4" src="https://github.com/user-attachments/assets/722aa9a7-7921-4025-94fd-d83a19834bef" />
+1.4. Дайте все права для пользователя sys_temp.
+
+![1-5] <img width="1600" height="900" alt="1-5" src="https://github.com/user-attachments/assets/06e0b145-ab46-484d-98e4-7813dbe337f8" />
+1.5. Выполните запрос на получение списка прав для пользователя sys_temp. (скриншот)
+
+![1-6](img width="1600" height="900" alt="1-6" src="https://github.com/user-attachments/assets/1f2cac72-7333-42b7-a39b-20cbd8792484" />
+1.6. Переподключитесь к базе данных от имени sys_temp.
+
+![1-7](<img width="1600" height="900" alt="1-7" src="https://github.com/user-attachments/assets/5eca131d-d5eb-4d83-ac5b-922b62fa3e03" />
+Для смены типа аутентификации с sha2 используйте запрос:
+
+ALTER USER 'sys_test'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+1.7. По ссылке https://downloads.mysql.com/docs/sakila-db.zip скачайте дамп базы данных.
+
+wget https://downloads.mysql.com/docs/sakila-db.zip
+unzip sakila-db.zip
+
+![1-8](<img width="1600" height="900" alt="1-8" src="https://github.com/user-attachments/assets/860fccca-5bbe-4c5f-a4f9-0d840f82996f" />
+1.8. Восстановите дамп в базу данных.
+
+source /home/maksim/sakila-db/sakila-schema.sql
+source /home/maksim/sakila-db/sakila-data.sql
+SHOW DATABASES;
+
+![1-9](<img width="1600" height="900" alt="1-9" src="https://github.com/user-attachments/assets/9caf6086-4b8f-411d-850c-5978469670da" />
+![1-10](<img width="1600" height="900" alt="1-10" src="https://github.com/user-attachments/assets/60563a79-38ac-4151-966d-efbf63d72eff" />
+![1-11](<img width="1600" height="900" alt="1-11" src="https://github.com/user-attachments/assets/1a8c5355-52af-4ed5-8fa5-1e67fddd6d43" />
+1.9. При работе в IDE сформируйте ER-диаграмму получившейся базы данных. При работе в командной строке используйте команду для получения всех таблиц базы данных. (скриншот)
+
+SHOW TABLES;
+
+![1-12](<img width="1600" height="900" alt="1-12" src="https://github.com/user-attachments/assets/56240ac7-aa3a-44ae-bdcd-853249754f8d" />
+![1-13](<img width="1920" height="1408" alt="1-13" src="https://github.com/user-attachments/assets/f5e0d13f-dfd2-42e0-9def-dba66012c0e4" />
+
+
 ### Задание 2
 
-`Приведите ответ в свободной форме........`
+`+---------------+--------------+
+| TABLE_NAME    | COLUMN_NAME  |
++---------------+--------------+
+| actor         | actor_id     |
+| address       | address_id   |
+| category      | category_id  |
+| city          | city_id      |
+| country       | country_id   |
+| customer      | customer_id  |
+| film          | film_id      |
+| film_actor    | actor_id     |
+| film_actor    | film_id      |
+| film_category | film_id      |
+| film_category | category_id  |
+| film_text     | film_id      |
+| inventory     | inventory_id |
+| language      | language_id  |
+| payment       | payment_id   |
+| rental        | rental_id    |
+| staff         | staff_id     |
+| store         | store_id     |
++---------------+--------------+`
 
 1. `Заполните здесь этапы выполнения, если требуется ....`
 2. `Заполните здесь этапы выполнения, если требуется ....`
@@ -67,7 +132,8 @@
 ```
 
 `При необходимости прикрепитe сюда скриншоты
-![Название скриншота 2](ссылка на скриншот 2)`
+![1-14](<img width="1600" height="900" alt="1-14" src="https://github.com/user-attachments/assets/df95ea00-a05c-4c04-9ba1-22b7bf057a7f" />
+)`
 
 
 ---
